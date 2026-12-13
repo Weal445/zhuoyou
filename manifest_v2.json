@@ -1,0 +1,83 @@
+{
+  "item": {
+    "id": "com.keal.zyhzpro",
+    "restype": "quick_app",
+    "name": "桌游盒子pro",
+    "description": "一款适合朋友聚会的小米穿戴快应用，支持 2–12 人传着手环玩。内含骰子、数字炸弹、狼人杀、海龟汤、谁是卧底和真心话六种玩法。手环会逐人记录骰子点数，按人数分配狼人杀身份，让玩家轮流查看卧底词语。题库收录 80 道海龟汤、100 组卧底词和 100 道真心话，选好人数就能开局。\n​",
+    "preview": [
+      "media/14851.png",
+      "media/14849.png",
+      "media/14853.png",
+      "media/14855.png",
+      "media/14852.png"
+    ],
+    "icon": "media/14848.png",
+    "cover": "media/14847.png",
+    "author": [
+      {
+        "name": "Keal",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "前往获取激活码",
+      "url": "https://kealnb.cc",
+      "icon": "link"
+    }
+  ],
+  "downloads": {
+    "xmrw5": {
+      "version": "1.0.2",
+      "file_name": "downloads/桌游盒子pro-方屏.rpk",
+      "versionCode": 3
+    },
+    "xmrw5xring": {
+      "version": "1.0.2",
+      "file_name": "downloads/桌游盒子pro-方屏.rpk",
+      "versionCode": 3
+    },
+    "xmrw6": {
+      "version": "1.0.2",
+      "file_name": "downloads/桌游盒子pro-方屏.rpk",
+      "versionCode": 3
+    },
+    "xmb10p": {
+      "version": "1.0.2",
+      "file_name": "downloads/桌游盒子pro-方屏.rpk",
+      "versionCode": 3
+    },
+    "xmb9p": {
+      "version": "1.0.2",
+      "file_name": "downloads/桌游盒子pro-方屏.rpk",
+      "versionCode": 3
+    },
+    "xmb10": {
+      "version": "1.0.2",
+      "file_name": "downloads/桌游盒子pro-胶囊屏.rpk",
+      "versionCode": 3
+    },
+    "xmb10nfc": {
+      "version": "1.0.2",
+      "file_name": "downloads/桌游盒子pro-胶囊屏.rpk",
+      "versionCode": 3
+    },
+    "xmb11": {
+      "version": "1.0.2",
+      "file_name": "downloads/桌游盒子pro-胶囊屏.rpk",
+      "versionCode": 3
+    },
+    "xmb11nfc": {
+      "version": "1.0.2",
+      "file_name": "downloads/桌游盒子pro-胶囊屏.rpk",
+      "versionCode": 3
+    },
+    "xmb9": {
+      "version": "1.0.2",
+      "file_name": "downloads/桌游盒子pro-胶囊屏.rpk",
+      "versionCode": 3
+    }
+  },
+  "ext": {}
+}
